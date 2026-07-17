@@ -1,4 +1,4 @@
-import { ChevronDown, Code, Gamepad2, BookOpen, Github } from 'lucide-react';
+import { Code, Gamepad2, BookOpen, Github } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export default function HeroSection() {
@@ -64,12 +64,7 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div className="mt-16 animate-bounce">
-          <a href="#featured" className="inline-flex flex-col items-center text-gray-400 hover:text-white transition-colors">
-            <span className="text-sm mb-2">向下滚动</span>
-            <ChevronDown size={24} />
-          </a>
-        </div>
+        
       </div>
     </section>
   );
