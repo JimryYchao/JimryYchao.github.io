@@ -35,6 +35,14 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/about"
+                  className="text-gray-400 hover:text-accent-400 transition-colors text-sm"
+                >
+                  关于
+                </a>
+              </li>
             </ul>
           </div>
 

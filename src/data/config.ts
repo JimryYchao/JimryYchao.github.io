@@ -18,6 +18,5 @@ export const siteConfig: SiteConfig = {
     { name: '游戏试玩', href: '/games' },
     { name: '技术文档', href: '/articles' },
     { name: 'GitHub', href: '/github' },
-    { name: '关于', href: '/about' },
   ],
 };
